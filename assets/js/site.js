@@ -130,7 +130,9 @@
     if (live && tpl && typeof MutationObserver !== 'undefined') {
       new MutationObserver(() => {
         const m = live.textContent.match(/^Step (\d+) of (\d+)$/);
-        if (m) live.textContent = tpl.replace('{n}', m[1]).replace('{m}', m[2]);
+        const text = m && tpl.replace('{n}', m[1]).replace('{m}', m[2]);
+        // same text (English page): writing it again would trigger this observer forever
+        if (m && text !== live.textContent) live.textContent = text;
       }).observe(live, { childList: true, characterData: true, subtree: true });
     }
   });
