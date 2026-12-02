@@ -426,7 +426,7 @@
       live = window.innerHeight >= 560;
       proc.classList.toggle('is-live', live);
       if (!live) { proc.style.height = ''; sheet.style.transform = ''; frames.forEach((f) => f.classList.add('is-marked')); return; }
-      proc.style.height = `${Math.round(window.innerHeight * (1 + (n - 1) * 0.7))}px`;
+      proc.style.height = `${Math.round(window.innerHeight * (1 + (n - 1) * 0.6))}px`;
       active = -1;
       update();
     };
