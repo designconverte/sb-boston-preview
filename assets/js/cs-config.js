@@ -24,5 +24,5 @@ window.CS_CONFIG = {
 
 // preview copy: the form is simulated and nothing is tracked
 window.CS_CONFIG = Object.assign({}, window.CS_CONFIG, { preview: true });
-window.CS_CONFIG.lead = Object.assign({}, window.CS_CONFIG.lead, { endpoint: '/pv-7gdjhphja2/api/lead.php', redirect: null });
+window.CS_CONFIG.lead = Object.assign({}, window.CS_CONFIG.lead, { endpoint: '/sb-boston-preview/api/lead.php', redirect: null });
 window.CS_CONFIG.tracking = Object.assign({}, window.CS_CONFIG.tracking, { mode: 'off', ga4: null, metaPixel: null, googleAds: null, gtm: null });
